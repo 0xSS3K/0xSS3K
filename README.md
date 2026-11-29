@@ -42,5 +42,3 @@
 </p>
 
 <br>
-
-<p align="center"><sub>Disponible para trabajo full time como analista SOC, analista de ciberseguridad o pentester junior.</sub></p>
